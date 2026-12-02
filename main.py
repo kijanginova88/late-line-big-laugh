@@ -3,12 +3,12 @@
 
 Writes one short line — the funniest excuse for being late to work —
 to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
-The gate allows 1 to 140 characters; this line is 100 characters.
+The gate allows 1 to 140 characters; this line is 108 characters.
 """
 
 import os
 
-ENTRY = "My alarm clock unionised overnight and went on strike. I crossed the picket line as fast as I could."
+ENTRY = "My alarm clock joined a union and went on strike this morning. I crossed the picket line as fast as I could."
 
 
 def main() -> None:
